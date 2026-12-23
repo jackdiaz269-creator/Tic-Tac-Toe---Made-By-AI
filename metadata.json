@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe",
+  "description": "Classic Tic Tac Toe with smart AI difficulty levels, pass-and-play mode, and tactile animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
